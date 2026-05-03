@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  background: #16213e;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  width: 320px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 24px;
+  color: #a8dadc;
+  letter-spacing: 0.1em;
+}
+
+.clock {
+  font-size: 3.5rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  color: #e2f0ff;
+  margin-bottom: 32px;
+  font-variant-numeric: tabular-nums;
+}
+
+.alarm-set {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.alarm-set label {
+  font-size: 0.85rem;
+  color: #a8dadc;
+  text-align: left;
+}
+
+.alarm-set input[type="time"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #2d4a7a;
+  border-radius: 8px;
+  background: #0f3460;
+  color: #e2f0ff;
+  font-size: 1.4rem;
+  text-align: center;
+  outline: none;
+}
+
+.alarm-set input[type="time"]:focus {
+  border-color: #a8dadc;
+}
+
+.alarm-set button {
+  padding: 10px;
+  background: #457b9d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.alarm-set button:hover {
+  background: #1d8aa6;
+}
+
+.alarm-status {
+  font-size: 0.9rem;
+  color: #a8b2c1;
+  margin-bottom: 16px;
+  min-height: 1.4em;
+}
+
+.alarm-status.active {
+  color: #a8dadc;
+}
+
+.alarm-status.ringing {
+  color: #e63946;
+  font-weight: bold;
+  animation: blink 0.6s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.stop-btn {
+  width: 100%;
+  padding: 12px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.stop-btn:hover {
+  background: #c1121f;
+}
+
+.hidden {
+  display: none;
+}
